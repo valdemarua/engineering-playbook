@@ -6,11 +6,11 @@ Use **rbcop** as the single linting and formatting runner, with **Standard's mai
 
 One command-line tool handles checking and formatting; upstream presets remove the work of managing style rules ourselves. Bundler and a small configuration make the setup easy to repeat across projects.
 
-In Footstat, the GitHub Actions lint step fell from **24 seconds with Standard to 2 seconds with rbcop** for **846 Ruby files**, about **12× faster**. The successful rbcop run started without a restored result cache. These are lint-step timings from this project, not a promise about total CI duration. See [the adoption PR](https://github.com/valdemarua/footstat/pull/258) and [the successful run](https://github.com/valdemarua/footstat/actions/runs/51161051071).
+rbcop runs the supported checks natively and caches unchanged results, keeping local feedback and CI linting fast. Measure cold and warm runs when adopting it; the benefit depends on the codebase and enabled plugins.
 
 ## Setup
 
-This version set was verified in Footstat on 2026-12-22. Pin rbcop while it is pre-1.0 and commit the resulting lockfile. Check compatibility with a project's Ruby version when adopting or upgrading it.
+Use this version set as a starting point. Pin rbcop while it is pre-1.0 and commit the resulting lockfile. Check compatibility with a project's Ruby version when adopting or upgrading it.
 
 ```ruby
 group :development, :test do
@@ -53,7 +53,7 @@ AllCops:
 
 `DisabledByDefault` keeps the enabled rule set under the inherited presets' control. Adjust file exclusions to match the project. For a plain Ruby project, omit standard-rails, the rubocop-rails plugin, and its inherited preset.
 
-This intentionally omits the Ruby-only `standard-custom` plugin and its `Standard/BlockSingleLineBraces` rule: single-line `do ... end` blocks are accepted. In the verified Footstat configuration, the other **472 enabled checks** were retained. This is our documented difference from exact Standard formatting; we avoid the Ruby fallback needed for that custom rule.
+This intentionally omits the Ruby-only `standard-custom` plugin and its `Standard/BlockSingleLineBraces` rule: single-line `do ... end` blocks are accepted. This is our documented difference from exact Standard formatting; we avoid the Ruby fallback needed for that custom rule.
 
 ## Everyday commands
 

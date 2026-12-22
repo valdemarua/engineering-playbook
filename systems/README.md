@@ -1,13 +1,13 @@
 # Applications and services
 
-Add a short profile here when documenting an application's architecture or adopting shared guidance. Link its repository and authoritative application docs rather than copying details that will drift.
+Use this section for reusable application and service profiles. Describe generic roles and patterns; keep names, repository links, infrastructure details, and implementation history in each application's own documentation.
 
 A useful profile covers:
 
-- Purpose and ownership.
+- Purpose and responsibilities.
 - Runtime, framework, datastore, and deployment approach.
 - Main boundaries, dependencies, and data flows.
-- Shared playbook decisions adopted, with links to implementation evidence.
-- Project-specific exceptions, their rationale, and any planned changes.
+- Applicable shared playbook decisions.
+- Common variations and their tradeoffs.
 
-No system profiles have been added yet. Footstat is the first implementation reference for [Ruby linting and formatting](../stacks/ruby-rails/linting-formatting.md); other architecture and stack choices should be recorded separately when needed.
+No reusable profiles have been added yet.

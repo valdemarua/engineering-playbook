@@ -7,7 +7,7 @@ Our shared reference for building and operating applications and services: archi
 | [Architecture](architecture/README.md) | Approaches, boundaries, and tradeoffs across systems |
 | [Stacks](stacks/README.md) | Language, framework, tooling, and runtime conventions |
 | [Decisions](decisions/README.md) | Accepted choices, their context, and consequences |
-| [Systems](systems/README.md) | Application and service profiles, and scoped exceptions |
+| [Systems](systems/README.md) | Reusable application and service profiles |
 
 Start with [Ruby/Rails](stacks/ruby-rails/README.md), including our [linting and formatting setup](stacks/ruby-rails/linting-formatting.md).
 
