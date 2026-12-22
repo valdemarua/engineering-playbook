@@ -8,6 +8,8 @@ One command-line tool handles checking and formatting; upstream presets remove t
 
 rbcop runs the supported checks natively and caches unchanged results, keeping local feedback and CI linting fast. Measure cold and warm runs when adopting it; the benefit depends on the codebase and enabled plugins.
 
+In a measured migration, the CI lint step fell from **24 seconds with Standard to 2 seconds with rbcop**—about **12× faster**, with no restored rbcop result cache. This measures the lint step, not the full CI workflow.
+
 ## Setup
 
 Use this version set as a starting point. Pin rbcop while it is pre-1.0 and commit the resulting lockfile. Check compatibility with a project's Ruby version when adopting or upgrading it.

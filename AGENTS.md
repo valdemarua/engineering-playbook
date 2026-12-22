@@ -13,7 +13,7 @@ Keep it practical and small. Document decisions we have actually made; label pro
 - Put reusable architecture guidance in `architecture/`, language/framework practices in `stacks/`, decision records in `decisions/`, and application/service context in `systems/`.
 - Add each new page to its section index. Prefer links to existing guidance over repeated copies.
 - State the scope, motivation, tradeoffs, and evidence behind a preference. Distinguish shared defaults from project-specific choices. Do not turn one project's stack or version into a universal requirement.
-- Keep guidance generic: do not name our applications or include their repository links, CI runs, file counts, or internal benchmark results. Use reusable examples and keep application-specific details in the application's own repository.
+- Keep guidance generic: do not name our applications or include their repository links, CI run links, or identifying details. Anonymized performance measurements are welcome; state what was measured and avoid promising the same result everywhere. Keep application-specific details in the application's own repository.
 - Keep decisions concise: status, date, scope, context, decision, and consequences. Preserve history by marking an old decision superseded and linking its replacement.
 - For Ruby/Rails, use rbcop for linting and formatting with the maintained Standard presets. Keep setup reproducible through Bundler; do not maintain individual RuboCop rules or todo files. See [the guide](stacks/ruby-rails/linting-formatting.md) for the accepted rule difference.
 - This is a public repository. Include public examples and links, never credentials, private infrastructure details, database dumps, or copied application environment files.
