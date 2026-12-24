@@ -10,7 +10,7 @@ Keep it practical and small. Document decisions we have actually made; label pro
 
 - Commit and push directly to `master` for this repository. Do not create branches or pull requests unless the user explicitly requests them. This rule applies to the playbook, not automatically to application repositories.
 - Read the relevant guide and decision records before changing a recommendation. Follow an application's own instructions when applying the playbook there.
-- Put reusable architecture guidance in `architecture/`, language/framework practices in `stacks/`, decision records in `decisions/`, and application/service context in `systems/`.
+- Put reusable architecture guidance in `architecture/`, language/framework practices in `stacks/`, CI, containers and deployment in `delivery/`, decision records in `decisions/`, and application/service context in `systems/`.
 - Add each new page to its section index. Prefer links to existing guidance over repeated copies.
 - State the scope, motivation, tradeoffs, and evidence behind a preference. Distinguish shared defaults from project-specific choices. Do not turn one project's stack or version into a universal requirement.
 - Keep guidance generic: do not name our applications or include their repository links, CI run links, or identifying details. Anonymized performance measurements are welcome; state what was measured and avoid promising the same result everywhere. Keep application-specific details in the application's own repository.
