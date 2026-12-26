@@ -12,11 +12,11 @@ For a codebase of **846 Ruby files**, the CI lint step fell from **24 seconds wi
 
 ## Setup
 
-Use this version set as a starting point. Pin rbcop while it is pre-1.0 and commit the resulting lockfile. Check compatibility with a project's Ruby version when adopting or upgrading it.
+Use the latest rbcop release; the version below is the latest at the time of writing. Pin it exactly while rbcop is pre-1.0 and commit the resulting lockfile. Each minor release can follow a newer RuboCop, so read its release notes, rerun the check, and review any correction diff when adopting or upgrading. Check compatibility with a project's Ruby version at the same time.
 
 ```ruby
 group :development, :test do
-  gem "rbcop", "0.4.0", require: false
+  gem "rbcop", "0.6.0", require: false
   # Maintained configuration presets for rbcop.
   gem "standard", "~> 1.57", require: false
   gem "standard-rails", "~> 1.6", require: false
@@ -98,4 +98,4 @@ When adopting this in another project, compare inspected files and findings agai
 
 Configuration lookup through `inherit_gem` still needs Ruby; do not add `--no-ruby` to this setup. Additional custom plugins may trigger Ruby fallback and reduce the speed benefit.
 
-References: [rbcop 0.4.0 usage and compatibility](https://github.com/costajohnt/rbcop/blob/v0.4.0/README.md), [Standard](https://github.com/standardrb/standard), [standard-rails](https://github.com/standardrb/standard-rails), and [our decision](../../decisions/0001-ruby-linting-formatting.md).
+References: [rbcop 0.6.0 usage and compatibility](https://github.com/costajohnt/rbcop/blob/v0.6.0/README.md), [rbcop releases](https://github.com/costajohnt/rbcop/releases), [Standard](https://github.com/standardrb/standard), [standard-rails](https://github.com/standardrb/standard-rails), and [our decision](../../decisions/0001-ruby-linting-formatting.md).
